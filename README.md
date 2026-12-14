@@ -22,13 +22,12 @@ Inside of your Astro + Starlight project, you'll see the following folders and f
 ├── public/
 ├── src/
 │   ├── assets/
+│   ├── content.config.ts
 │   ├── content/
-│   │   ├── docs/
-│   │   └── config.ts
+│   │   └── docs/
 │   └── env.d.ts
 ├── astro.config.mjs
 ├── package.json
-├── tailwind.config.mjs
 └── tsconfig.json
 ```
 
@@ -39,6 +38,8 @@ Images can be added to `src/assets/` and embedded in Markdown with a relative li
 Static assets, like favicons, can be placed in the `public/` directory.
 
 ## 🧞 Commands
+
+Node.js 22.23.4以上が必要です。依存関係は `npm ci` でインストールします。
 
 All commands are run from the root of the project, from a terminal:
 

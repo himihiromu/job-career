@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
 
 // https://astro.build/config
 export default defineConfig({
@@ -11,11 +11,11 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: '自己紹介',
-			social: {
-				github: 'https://github.com/himihiromu/job-career',
-				'x.com': 'https://x.com/IT12921265',
-				discord: 'https://discordapp.com/users/404351600719822849',
-			},
+			social: [
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/himihiromu/job-career' },
+				{ icon: 'x.com', label: 'X', href: 'https://x.com/IT12921265' },
+				{ icon: 'discord', label: 'Discord', href: 'https://discordapp.com/users/404351600719822849' },
+			],
 			sidebar: [
 				{ label: '初めに', link: '/intro/'},
 				{
@@ -47,6 +47,6 @@ export default defineConfig({
 				maxHeadingLevel: 4
 			}
 		}),
-		tailwind({ applyBaseStyles: false }),
 	],
+	vite: { plugins: [tailwindcss()] },
 });
