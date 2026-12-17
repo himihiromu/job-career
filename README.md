@@ -55,3 +55,8 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+
+## TypeScript の検査と整形
+
+`npm ci` の後、`npm run lint` で TypeScript と Astro の設定・フロントマターを検査し、`npm run format` で整形します。
+テンプレート内の参照を誤判定するため、`.astro` では未使用変数と未使用インポートの検査を除外しています。
