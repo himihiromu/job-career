@@ -23,6 +23,8 @@ export default defineConfig({
 					items: [
 						// Each item here is one entry in the navigation menu.
 						{ label: '自己紹介', slug: 'self-introduction' },
+						{ label: 'スキル・利用歴', slug: 'skills' },
+						{ label: '資格', slug: 'qualifications' },
 					],
 				},
 				{
@@ -40,6 +42,7 @@ export default defineConfig({
 						{ label: '職歴', slug: 'job-career' },
 					],
 				},
+				{ label: '個人活動・制作物', slug: 'projects' },
 			],
 			customCss: ['./src/tailwind.css'],
 			tableOfContents: {

@@ -1,25 +1,40 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
+title: 職務経歴・個人活動
+description: himihiromuの職務経験、スキル、個人活動・制作物をまとめたサイト
 template: splash
 hero:
   title: 田んぼの職務経歴書
-  tagline: Astroとstarlightで静的Webサイト形式の職務経歴書を作成しました。
+  tagline: 開発業務、要求・要件の整理、チーム運営の経験と、個人の制作物をまとめています。
   actions:
-    - text: 内容はこちら
-      link: /job-career/intro
+    - text: 職歴を見る
+      link: /job-career/job-career
       icon: right-arrow
       variant: primary
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
 
-## Next steps
+## 掲載内容
 
-<CardGrid stagger>
+<CardGrid>
 	<LinkCard
-    title="Read the self introdjction"
-    description="自己紹介のトップ"
-    href="/job-career/intro"
+    title="自己紹介"
+    description="現在の担当業務と、個人で取り組んでいること"
+    href="/job-career/self-introduction"
+    />
+	<LinkCard
+    title="スキル・利用歴"
+    description="業務・個人活動・学習で使っている技術"
+    href="/job-career/skills"
+    />
+	<LinkCard
+    title="個人活動・制作物"
+    description="開発環境、GASテンプレート、技術資料"
+    href="/job-career/projects"
+    />
+	<LinkCard
+    title="資格"
+    description="取得した資格と取得年"
+    href="/job-career/qualifications"
     />
 </CardGrid>
